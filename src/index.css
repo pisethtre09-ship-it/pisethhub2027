@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #050b14;
+    --bg-surface: rgba(12, 22, 38, 0.72);
+    --border-hairline: rgba(255, 255, 255, 0.09);
+    --accent-sky: #0ea5e9;
+    --accent-amber: #f59e0b;
+  }
+
+  html {
+    background-color: #050b14;
+    color: #f1f5f9;
+    font-family: "Kantumruy Pro", "Plus Jakarta Sans", system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #050b14;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: "Outfit", "Kantumruy Pro", system-ui, sans-serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* Subtle CRT / PS1 Boot Grid Texture */
+.boot-scanlines {
+  background-image: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.025) 50%,
+    transparent 50%
+  );
+  background-size: 100% 4px;
+}
+
+/* 3D Glassmorphism Card Surface */
+.glass-card-surface {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.065) 0%,
+    rgba(13, 25, 45, 0.62) 48%,
+    rgba(5, 11, 20, 0.85) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe-only {
+    animation: none !important;
+    transition: none !important;
+  }
+}
